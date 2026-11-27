@@ -9,34 +9,48 @@
     visibility: hidden !important;
 }
 
-/* In-Player Overlays, Badges, and Flying CTAs during Ads */
+/* In-Player Overlays, Badges, Skip Buttons, and Flying CTAs during Ads */
 .html5-video-player.ad-showing .ytp-ad-player-overlay,
+.html5-video-player.ad-showing .ytp-ad-player-overlay-layout,
 .html5-video-player.ad-showing .ytp-ad-player-overlay-flyout-cta,
 .html5-video-player.ad-showing .ytp-ad-action-interstitial,
 .html5-video-player.ad-showing .ytp-ad-image-overlay,
 .html5-video-player.ad-showing .ytp-ad-text,
 .html5-video-player.ad-showing .ytp-ad-preview-container,
+.html5-video-player.ad-showing .ytp-ad-skip-button,
+.html5-video-player.ad-showing .ytp-ad-skip-button-modern,
+.html5-video-player.ad-showing .ytp-skip-ad-button,
+.html5-video-player.ad-showing .ytp-ad-skip-button-container,
+.html5-video-player.ad-showing .ytp-ad-skip-button-slot,
 .html5-video-player.ad-showing .ytp-ad-survey,
 .html5-video-player.ad-showing .ytp-ad-timed-pie-countdown-container,
 .html5-video-player.ad-showing .ytp-ad-hover-text-container,
 .html5-video-player.ad-showing .ytp-ad-persistent-companion-container,
 .html5-video-player.ad-showing .ytp-ad-overlay-container,
 .html5-video-player.ad-showing .ytp-ad-message-container,
-.html5-video-player.ad-interrupting .ytp-ad-player-overlay {
+.html5-video-player.ad-interrupting .ytp-ad-player-overlay,
+.html5-video-player.ad-interrupting .ytp-ad-player-overlay-layout,
+.html5-video-player.ad-interrupting .ytp-skip-ad-button,
+.html5-video-player.ad-interrupting .ytp-ad-skip-button-container {
     display: none !important;
     visibility: hidden !important;
     opacity: 0 !important;
     pointer-events: none !important;
 }
 
-/* Top Homepage Masthead & Hero Promos */
+/* Top Homepage Masthead & Hero Promos (YouTube & YouTube Music) */
 #masthead-ad,
 ytd-banner-promo-renderer,
 ytd-video-masthead-ad-v3-renderer,
 ytd-primetime-promo-renderer,
 ytd-statement-banner-renderer,
 ytd-rich-section-renderer:has(ytd-statement-banner-renderer),
-ytd-mealbar-promo-renderer {
+ytd-mealbar-promo-renderer,
+yt-mealbar-promo-renderer,
+ytmusic-mealbar-promo-renderer,
+ytmusic-statement-banner-renderer,
+ytmusic-popup-container:has(ytmusic-mealbar-promo-renderer),
+ytmusic-popup-container:has(yt-mealbar-promo-renderer) {
     display: none !important;
     visibility: hidden !important;
     height: 0 !important;
@@ -87,9 +101,10 @@ ytd-engagement-panel-section-list-renderer[target-id="engagement-panel-shopping-
     opacity: 0 !important;
 }
 
-/* Anti-Adblock Enforcement Modal & Dark Backdrops */
+/* Anti-Adblock Enforcement Modal & Dark Backdrops (YouTube & YouTube Music) */
 tp-yt-paper-dialog:has(ytd-enforcement-message-view-model),
 ytd-popup-container:has(ytd-enforcement-message-view-model),
+ytmusic-popup-container:has(ytd-enforcement-message-view-model),
 ytd-enforcement-message-view-model {
     display: none !important;
     visibility: hidden !important;
